@@ -1,0 +1,59 @@
+// VARIABILI CHE CONTENGONO BOOLEANI. IN JAVASCRIPT , USIAMO camelCase con style standard! 
+
+
+
+// LET : CAMBIO IL CONTENUTO
+
+// CONST : NO
+// ()  =  Quando usare le funzioni; racchiudi paramenti all'interno, fai operazioni  SIA SE UNO UNA FUNZIONE CHE QUANDO RICHIAMATA. OPERATORI: TIPI DI DATO VARIABILI.
+// VALORI DI QUALSIASI TIPO. DATI PRIMITIVI: IMMUTABILI E COMPLESSI_ MUTABILI ( CAMBIA A COSA CONTINE OGNI GRUPPO : DAL PRIMO HAI: STRINGHE , BOLEANI, NUMERI, RISULTI CM; BIG-INT,UNDEFINED,NULL- POI; AL ALTRO GRUPPO HAI: OGGETTI, ARRAY, FUNZIONI.)
+
+// Nomi indicati da variabili per identif.   , devono seguire le regole funzioni e classi di sintassi. chiavi= stringhe o simboli le () contengono  parametri o anche variabili, input. 
+
+// var e const=contenitori cosa metto nei contenitori: tipi di dato. cosa cè dentro? -> stringhe, numeri e booleani.; ( come interagiscono? -> condizioni,cicli,funzioni, oggetti,classi d'ogg.);
+// OPERATORI: ARITMENTICI, CONFRONTO, LOGICI ( &&,||,!) , E DI ASSEGNAZIONE( Assegnare valori_usa operatore d'assegnazione o operatori per variab.)
+
+
+// OPERATORI MATEMATICI IN JAVASCRIPT= PER CALCOLO DEI RESTI E DIFFERENZE.GESTIONE DI OP. MAT. 
+
+
+A QUESTO ESERCIZIO Abbiamo come usare creare variabili, COME USARE MATHFLOOR ()->FUNZIONE PER I CALCOLI MATEMATICI; Quindi fare calcoli matematici ed ottenere il resto tramite il simbolo % , (IN QUESTO CASO ARROTONDARE X DIFETTO.);
+
+
+
+$ = SIMBOLO DEL DOLLARO PER INSERIRE VALORI E PARENTESI GRAFFE DOVE INSERIRE VALORI, PER LE STRINGHE DI USCITA CON QUESTI SIMBOLI SI POSSONO USARE , SOLO I BACKTICK   `
+
+
+
+
+CI SONO MOLTI MODI PER DARE INTERPRETAZIONI MA IL LINGUAGGIO DI PRAGRAMMA E' SEMPLICEMNETO DI STESURA UNIVOCO.
+
+PER IL MIO ESERCIZIO POTEVO RISOLVERE ANCHE ALTRI CASI COME:
+
+
+
+
+const tot= 44;
+const file= 11;
+console.log( `Ci sono ${tot / fila} file di gatti, ne mancano ${fila - (tot % fila)} , e ne avanzano ${tot % fila} E`);
+
+Ma non è programma ed operazione svolta; solo dichiarazione per iscritta. 
+
+
+OPPURE DARE DIRETTO IL RISULTATO DA VEDERSI :
+
+console.log( 44 / 11);
+
+console.log( 44 % 11);
+console.log( 44 - 11);
+  Ed il risultato però, non sarebbe anche quello aspettato dalla traccia di es.
+
+  O fare un calcolo diverso e resettato come:
+
+  const tot= 44;
+   const fila= 11;
+    const file= (tot /fila);
+     const resto = (fila - resto);
+ 
+  const mancanti= (fila-resto);
+  console.log(file, resto, mnacanti);
